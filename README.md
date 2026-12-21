@@ -1,6 +1,6 @@
 # Boundary-Aware Pruned Spatial Graph Attention Networks (`BAP-SGAT`) for Scalable Cortical Domain Discovery in Human Brain Spatial Transcriptomics
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Fahim-KUET101/CSE526-Group04-BAP-SGAT/blob/main/BAP_SGAT_Master_Verification.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Fahim-KUET101/CSE526-Group04-BAP-SGAT/blob/main/BAP_SGAT_Master_Verification_.ipynb)
 
 ---
 
@@ -30,7 +30,7 @@
 - **Google Drive Main Project Folder (`CSE526_Fahim_Ifti_Ishmat_Reshma_Group04`):** https://drive.google.com/drive/folders/1FMvIj2FRqQcudSbvRWCr18MWGhMagemj?usp=drive_link
 - **Related Research Papers Folder (`01_Related_Paper`):** https://drive.google.com/drive/folders/1zQerx2TP1bxb_5OqdgRr0NHs1SvxS0Jn?usp=drive_link
 - **GitHub Source Code Repository:** https://github.com/Fahim-KUET101/CSE526-Group04-BAP-SGAT
-- **One-Click Google Colab Verification Notebook:** https://colab.research.google.com/github/Fahim-KUET101/CSE526-Group04-BAP-SGAT/blob/main/BAP_SGAT_Master_Verification.ipynb
+- **One-Click Google Colab Verification Notebook:** https://colab.research.google.com/github/Fahim-KUET101/CSE526-Group04-BAP-SGAT/blob/main/BAP_SGAT_Master_Verification_.ipynb
 - **Public Benchmark Dataset (Hugging Face AnnData Mirror):** https://huggingface.co/datasets/Shaow/dlpfc_visium_4slice
 
 ---
