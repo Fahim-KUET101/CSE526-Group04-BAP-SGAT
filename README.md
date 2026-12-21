@@ -108,10 +108,10 @@ CSE526_Fahim_Ifti_Ishmat_Reshma_Group04/
 
 ## Individual Contributions (CRediT Taxonomy)
 
-- **Fahim Ahmed Mondal (`2023-2-96-015`):** Conceptualization, Methodology, Software (`ChunkedSparseAgg`, Tied `BAP-SGAT` architecture, pure-NumPy VST, pure-Python Ward-EEE clustering), Investigation (Experiments 2A, 2B, 3A, 3B), Writing – Original Draft, Supervision & Project Coordination.
-- **Iftekharul Islam Ifti (`2026-1-96-027`):** Data Curation (SpatialLIBD DLPFC Hugging Face ingestion, 4-slice cohort audit, gene symbol & spatial coordinate verification), Software (Task 1 K-Means & Leiden non-spatial baseline pipeline), Validation, Writing – Review & Editing.
-- **Ishmat Zaman (`2026-2-96-018`):** Formal Analysis (paired Wilcoxon signed-rank, paired *t*-test, Mann–Whitney *U* statistical verification, empirical Big-$O$ log–log scaling analysis), Visualization (spatial reconstruction maps, ablation plots, scalability charts), Presentation Design, Writing – Review & Editing.
-- **Reshma Akter (`2026-2-96-016`):** Biological Validation & Explainability (Experiment 3C canonical cortical biomarker literature mapping, Global Moran's $I$ interpretation, intra-layer vs. cross-boundary attention analysis), Literature Review & Related Work Analysis, Documentation, Writing – Review & Editing.
+- **Fahim Ahmed Mondal (`2023-2-96-015`):** Conceptualization, Methodology, Software (`ChunkedSparseAgg`, Tied `BAP-SGAT` architecture, pure-NumPy VST, pure-Python Ward-EEE clustering,Task 1 K-Means & Leiden non-spatial baseline pipeline), Investigation (Experiments 2A, 2B, 3A, 3B),Formal analysis (paired Wilcoxon signed-rank, paired *t*-test, Mann–Whitney *U* statistical verification, empirical Big-$O$ log–log scaling analysis), Writing – Original Draft,Presentation Design, Supervision & Project Coordination,Literature Review & Related Work Analysis, Validation.
+- **Iftekharul Islam Ifti (`2026-1-96-027`):** Data Curation ,Literature Review & Related Work Analysis, Validation, Presentation.
+- **Ishmat Zaman (`2026-2-96-018`):** Formal Analysis, Visualization, Literature Review & Related Work Analysis, Presentation.
+- **Reshma Akter (`2026-2-96-016`):** Biological Validation & Explainability, Literature Review & Related Work Analysis, Presentation.
 
 ---
 
