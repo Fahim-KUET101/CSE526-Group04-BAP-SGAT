@@ -1,6 +1,6 @@
 # Boundary-Aware Pruned Spatial Graph Attention Networks (`BAP-SGAT`)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Fahim-KUET101/YOUR_NEW_REPO_NAME/blob/main/BAP_SGAT_Master_Verification.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Fahim-KUET101/CSE526-Group04-BAP-SGAT/blob/main/BAP_SGAT_Master_Verification_.ipynb)
 
 
 **Course:** CSE 526 — Bioinformatics Algorithms, Dept. of CSE, East West University (Fall 2026)  
